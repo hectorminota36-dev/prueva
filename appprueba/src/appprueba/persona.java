@@ -27,11 +27,10 @@ public class persona {
 
     @Override
     public String toString() {
+        System.out.println(nombre);
         return "nombre: " + nombre ;
+    
+    
     }
-    
-    
-    
-  
 }
 
